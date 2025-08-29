@@ -1,5 +1,8 @@
 # Axiell Collections Frontline Support Assistant
 
+## Axiell logo:
+https://www.axiell.com/app/themes/axiell/dist/images/logo_b3660c53.svg
+
 A Streamlit-based AI-powered support assistant designed to help frontline support staff assist Axiell Collections customers with common issues and questions.
 
 ## Features
@@ -16,7 +19,7 @@ A Streamlit-based AI-powered support assistant designed to help frontline suppor
 ### Prerequisites
 
 - Python 3.11 or higher
-- OpenAI API key
+- OpenRouter API key (recommended) or OpenAI API key
 
 ### Installation
 
@@ -27,8 +30,17 @@ A Streamlit-based AI-powered support assistant designed to help frontline suppor
    ```
 
 3. Create a `.env` file in the project root:
+   
+   **Option 1: OpenRouter (Recommended for GPT-4.1)**
+   ```bash
+   OPENROUTER_API_KEY=your_openrouter_api_key_here
+   OPENROUTER_MODEL=openai/gpt-4.1
+   ```
+   
+   **Option 2: OpenAI (Fallback)**
    ```bash
    OPENAI_API_KEY=your_openai_api_key_here
+   OPENAI_MODEL=gpt-4
    ```
 
 4. Run the application:
@@ -42,7 +54,16 @@ A Streamlit-based AI-powered support assistant designed to help frontline suppor
 
 ### Environment Variables
 
-- `OPENAI_API_KEY`: Your OpenAI API key (required)
+- `OPENROUTER_API_KEY`: Your OpenRouter API key (recommended for GPT-4.1)
+- `OPENAI_API_KEY`: Your OpenAI API key (fallback option)
+
+### Context Files
+
+The application automatically loads context from these files:
+- `context/axiell.txt`: Information about Axiell as a company
+- `context/axiell-intelligence.txt`: Information about Axiell's AI capabilities
+
+These files provide the AI assistant with comprehensive knowledge about Axiell's products, services, and expertise.
 
 ### Customization
 

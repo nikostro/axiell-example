@@ -9,7 +9,14 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-# OpenAI Configuration
+# OpenRouter Configuration
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+OPENROUTER_BASE_URL = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
+OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1")
+OPENROUTER_MAX_TOKENS = int(os.getenv("OPENROUTER_MAX_TOKENS", "1000"))
+OPENROUTER_TEMPERATURE = float(os.getenv("OPENROUTER_TEMPERATURE", "0.7"))
+
+# OpenAI Configuration (for backward compatibility)
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4")
 OPENAI_MAX_TOKENS = int(os.getenv("OPENAI_MAX_TOKENS", "1000"))
@@ -120,10 +127,14 @@ COMMON_ISSUES = [
 # Validation
 def validate_config():
     """Validate that required configuration is present"""
-    if not OPENAI_API_KEY:
-        raise ValueError("OPENAI_API_KEY environment variable is required")
+    # Check for either OpenRouter or OpenAI configuration
+    if not OPENROUTER_API_KEY and not OPENAI_API_KEY:
+        raise ValueError("Either OPENROUTER_API_KEY or OPENAI_API_KEY environment variable is required")
     
-    if not OPENAI_MODEL:
-        raise ValueError("OPENAI_MODEL environment variable is required")
+    if OPENROUTER_API_KEY and not OPENROUTER_MODEL:
+        raise ValueError("OPENROUTER_MODEL environment variable is required when using OpenRouter")
+    
+    if OPENAI_API_KEY and not OPENAI_MODEL:
+        raise ValueError("OPENAI_MODEL environment variable is required when using OpenAI")
     
     return True

@@ -29,7 +29,13 @@ def create_env_file():
     try:
         with open(env_file, "w") as f:
             f.write("# Axiell Collections Support Assistant Environment Configuration\n")
-            f.write("# Add your OpenAI API key below\n\n")
+            f.write("# Choose either OpenRouter (recommended) or OpenAI\n\n")
+            f.write("# OpenRouter Configuration (recommended for GPT-4.1)\n")
+            f.write("OPENROUTER_API_KEY=your_openrouter_api_key_here\n")
+            f.write("OPENROUTER_MODEL=openai/gpt-4.1\n")
+            f.write("OPENROUTER_MAX_TOKENS=1000\n")
+            f.write("OPENROUTER_TEMPERATURE=0.7\n\n")
+            f.write("# OpenAI Configuration (fallback)\n")
             f.write("OPENAI_API_KEY=your_openai_api_key_here\n")
             f.write("OPENAI_MODEL=gpt-4\n")
             f.write("OPENAI_MAX_TOKENS=1000\n")
@@ -56,6 +62,7 @@ def validate_setup():
         import streamlit
         import openai
         import dotenv
+        import requests
         print("✅ All required packages are available")
         return True
     except ImportError as e:

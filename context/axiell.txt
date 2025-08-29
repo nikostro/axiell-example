@@ -1,0 +1,38 @@
+Axiell is a leading provider of software solutions for libraries, museums, archives, and schools worldwide. Founded in 1983, Axiell has been at the forefront of cultural heritage technology for over 40 years.
+
+About Axiell:
+- Axiell is a global company with headquarters in Sweden and offices in the UK, US, Canada, Australia, and other countries
+- The company specializes in collections management systems, digital asset management, and public access solutions
+- Axiell serves over 3,000 cultural institutions across 60+ countries
+- The company is committed to preserving and making cultural heritage accessible through innovative technology
+
+Core Products:
+- Axiell Collections: Comprehensive museum and archive management system
+- Axiell DAMS: Digital asset management system powered by Piction
+- Axiell Arena: Library management system
+- Axiell Flow: Workflow automation and process management
+- Axiell Move: Collections relocation and storage management
+- Axiell Intelligence: AI-powered collections enrichment and data management
+
+Mission and Values:
+- To provide innovative technology solutions that help cultural institutions preserve, manage, and share their collections
+- Commitment to open standards and interoperability
+- Focus on user experience and accessibility
+- Support for multilingual and multicultural collections
+- Emphasis on data security and privacy
+
+Industry Focus:
+- Museums and galleries
+- Archives and special collections
+- Public and academic libraries
+- Schools and educational institutions
+- Cultural heritage organizations
+- Government and corporate archives
+
+Axiell's solutions are designed to help cultural institutions:
+- Manage collections more efficiently
+- Improve data quality and accessibility
+- Engage with diverse audiences
+- Preserve cultural heritage for future generations
+- Facilitate research and discovery
+- Streamline administrative processes
