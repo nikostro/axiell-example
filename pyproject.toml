@@ -1,0 +1,12 @@
+[project]
+name = "axiell-example"
+version = "0.1.0"
+description = "Axiell Collections Frontline Support Assistant"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+    "streamlit>=1.49.0",
+]
